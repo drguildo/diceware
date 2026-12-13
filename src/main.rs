@@ -39,7 +39,7 @@ fn main() {
             println!("{}", diceware::generate_password(&wordlist, *numwords));
         }
         Err(e) => {
-            eprintln!("Failed to load word list: {}", e.to_string());
+            eprintln!("Failed to load word list: {}", e);
             std::process::exit(1);
         }
     }
